@@ -26,7 +26,7 @@ A Streamlit app that helps you decide whether to buy something: **buy it outrigh
 Requires **Python 3.12+**.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Harsheel-1610/capital-allocation-engine.git
 cd capital-allocation-engine
 
 python -m venv .venv
