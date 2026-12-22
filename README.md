@@ -76,3 +76,7 @@ GitHub Actions runs the same tests on every push and pull request (`.github/work
 
 - Vault data is stored locally in `wishlist.db`. It is git-ignored, so your personal entries are never committed.
 - The model is trained on **synthetic** data and is meant for education and demonstration, not financial advice.
+
+## License
+
+Released under the [MIT License](LICENSE).
