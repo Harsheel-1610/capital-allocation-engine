@@ -1,0 +1,12 @@
+# Normalize line endings across Windows / macOS / Linux
+* text=auto eol=lf
+
+*.py   text diff=python
+*.md   text
+*.csv  text
+*.toml text
+*.yml  text
+
+*.joblib binary
+*.db     binary
+*.png    binary
